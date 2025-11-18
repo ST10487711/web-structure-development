@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enquiry - Hospice Charity Shop</title>
+  <link rel="stylesheet" href="style.css/style.css">
+  <body style="background: url('images/beckground image.jpg') no-repeat center center fixed; background-size: cover;"></body>
+
+  <meta name="description" content="Submit your enquiry to the Hospice Charity Shop. Find out more about our services, donations, and volunteering opportunities." />
+  <meta name="keywords" content="charity, hospice, enquiry, volunteering, donations, shop" />
+  <meta name="author" content="Hospice Charity Shop" />
+
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("YOUR_USER_ID"); 
+    })();
+  </script>
+</head>
+
+<body style="background:url('i') no-repeat center center fixed; background-size:cover;">
+  <header>
+    <nav class="navbar">
+      <div class="nav-logo"></div>
+      <h1>Enquiry</h1>
+      <nav>
+        <a href="index.html">Home</a> | 
+        <a href="about.html">About</a> | 
+        <a href="services.html"> Services</a> | 
+        <a href="enquiry.html" class="active">Enquiry</a> | 
+        <a href="contact.html">Contact</a>
+      </nav>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <div class="form-box">
+        <h2>Submit Your Enquiry</h2>
+        <p>Please fill out the form below and we’ll get back to you shortly.</p>
+
+        <form id="enquiry-form">
+          <label for="enquiry-name">Full Name:</label><br>
+          <input type="text" id="enquiry-name" name="name" placeholder="Enter your full name" required><br><br>
+
+          <label for="enquiry-email">Email Address:</label><br>
+          <input type="email" id="enquiry-email" name="email" placeholder="Enter your email" required><br><br>
+
+          <label for="message">Your Enquiry:</label><br>
+          <textarea id="message" name="message" rows="5" placeholder="Type your enquiry here..." required></textarea><br><br>
+
+          <button type="submit">Submit</button>
+          <p id="status-message"></p>
+         <script src="javascript/script enquiry.js"></script>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="moving-text">&copy; 2025 Hospice Charity Shop | All Rights Reserved</p>
+  </footer>

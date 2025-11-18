@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Hospice Charity Shop</title>
+
+  <meta name="description" content="Get in touch with the Hospice Charity Shop. Contact us for enquiries, volunteering, and donation opportunities.">
+  <meta name="keywords" content="charity, hospice, contact, donation, volunteering, east rand">
+  <meta name="author" content="Hospice Charity Shop">
+
+  
+  <link rel="stylesheet" href="style.css/style.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body style="background:url('images/beckground\ image.jpg') no-repeat center center fixed; background-size: cover;">
+  <header>
+    <h1>Contact Us</h1>
+    <nav>
+      <a href="index.html">Home</a> | 
+      <a href="about.html">About</a> | 
+      <a href="services.html"> Services</a> | 
+      <a href="enquiry.html">Enquiry</a> | 
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Get in Touch</h2>
+      <p><strong>Email:</strong> hospiceeastrand.co.za</p>
+      <p><strong>Phone:</strong> +27 61 702 0421</p>
+      <p><strong>Address:</strong> 1401 Frank Street, Germiston, RSA</p>
+
+      <p><strong>Follow us:</strong></p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/yourpage" target="_blank" class="social-icon instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/HospiceEastRand/" target="_blank" class="social-icon facebook">
+          <i class="fab fa-facebook"></i>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Send Us a Message</h2>
+      <form id="contact-form">
+        <label for="contact-name">Full Name:</label><br>
+        <input type="text" id="contact-name" name="name" placeholder="Enter your name" required><br><br>
+
+        <label for="contact-email">Email Address:</label><br>
+        <input type="email" id="contact-email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label for="message-type">Message Type:</label><br>
+        <select id="message-type" name="message-type" required>
+          <option value="">-- Select Type --</option>
+          <option value="General">General</option>
+          <option value="Feedback">Feedback</option>
+          <option value="Support">Support</option>
+        </select><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" placeholder="Type your message here..." required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+        <p id="status-message"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Find Us on the Map</h2>
+      <div class="map-container">
+        <iframe 
+          width="800"
+          height="600"
+            src="https://www.bing.com/maps/embed?h=600&w=800&cp=-26.193028~28.301125&lvl=12&typ=d&sty=r&sp=point.-26.193028_28.301125_Hospice%20Charity%20Shop
+          frameborder="0
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="moving-text"><strong>Working Hours:</strong> Mon–Fri: 9:00 AM–5:00 PM | Sat: 9:00 AM–1:00 PM</p>
+    <p class="moving-text">Sunday & Public Holidays: Closed</p>
+    <p class="moving-text">&copy; 2025 Hospice Charity Shop</p>
+  </footer>
+    <script src="javascript/script enquiry.js"></script>
+  
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
